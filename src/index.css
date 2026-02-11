@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat+Alternates:wght@700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-title: 'Montserrat Alternates', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  --color-text-primary: #585566;
+  --color-text-secondary: #B1B0B8;
+  --color-text-tertiary: #7A7A93;
+  --color-accent: #FF9419;
+  --color-border: #E3E3E5;
+  --color-background: #FFFFFF;
+  --color-bg-page: #F5F5F7;
+
+  --text-base: 15px;
+
+  --animate-fade-in: fade-in 0.2s ease-out;
+  --animate-slide-up: slide-up 0.3s ease-out;
+  --animate-scale-in: scale-in 0.2s ease-out;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-text-primary);
+  background-color: var(--color-bg-page);
+  line-height: 1.5;
+}
+
+@media (min-width: 640px) {
+  body {
+    padding: 2rem 0;
+  }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slide-up {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+
+@keyframes scale-in {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+}
